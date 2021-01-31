@@ -1,1 +1,1 @@
-Welcome to the ap wiki!
+Welcome to the ap wiki! The main documentation can be found <a href=https://awtpi314.github.io/ap/>here</a>.
